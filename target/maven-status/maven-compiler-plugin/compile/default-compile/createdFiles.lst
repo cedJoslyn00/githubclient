@@ -1,0 +1,9 @@
+com\una\githubclient\domain\User.class
+com\una\githubclient\service\GitHubApi.class
+com\una\githubclient\ui\MainApp.class
+com\una\githubclient\domain\LanguageStats.class
+com\una\githubclient\domain\Repo.class
+com\una\githubclient\ui\MainController.class
+com\una\githubclient\util\Formatter.class
+com\una\githubclient\service\HttpClientFactory.class
+com\una\githubclient\util\RateLimitInfo.class

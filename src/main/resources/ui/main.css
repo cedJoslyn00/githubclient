@@ -1,0 +1,119 @@
+.root {
+    -fx-background-color: #1e1e2f;
+    -fx-padding: 15;
+    -fx-font-family: "Segoe UI", "Arial", sans-serif;
+}
+
+.text-field {
+    -fx-background-color: #2c2c3e;
+    -fx-text-fill: #ffffff;
+    -fx-background-radius: 8;
+    -fx-border-radius: 8;
+    -fx-border-color: #3a3a4f;
+    -fx-border-width: 1px;
+    -fx-padding: 6 12 6 12;
+    -fx-font-size: 14px;
+}
+
+.button {
+    -fx-background-color: #3b82f6;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 8;
+    -fx-cursor: hand;
+    -fx-padding: 8 16 8 16;
+    -fx-font-size: 14px;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.25), 4,0,0,2);
+}
+.button:hover {
+    -fx-background-color: #2563eb;
+}
+
+.label {
+    -fx-text-fill: #f1f1f1;
+    -fx-font-size: 13px;
+}
+
+#nameLabel {
+    -fx-text-fill: #ffffff;
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+}
+
+#statusLabel {
+    -fx-text-fill: #f87171;
+    -fx-font-size: 12px;
+    -fx-font-style: italic;
+}
+
+#profileBox {
+    -fx-background-color: #2c2c3e;
+    -fx-background-radius: 12;
+    -fx-padding: 12;
+    -fx-border-radius: 12;
+    -fx-border-color: #3a3a4f;
+    -fx-border-width: 1px;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.3), 5,0,0,2);
+}
+
+#avatarView {
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.5), 5,0,0,2);
+    -fx-background-radius: 40;
+}
+
+/* PieChart - Personalización de colores por lenguaje */
+#languageChart {
+    -fx-pie-label-visible: true;
+    -fx-pie-label-font-size: 12px;
+    -fx-pie-label-fill: white; /* Letras blancas siempre */
+
+    /* Colores específicos para los segmentos */
+    /* Estos colores son vibrantes y contrastan bien con fondo oscuro */
+}
+
+/* Segmento para C++ (naranja intenso) */
+#languageChart .data0 .chart-pie-area {
+    -fx-pie-color: #FF6B6B; /* Naranja rojizo vibrante */
+}
+
+/* Segmento para Java (azul eléctrico) */
+#languageChart .data1 .chart-pie-area {
+    -fx-pie-color: #4ECDC4; /* Azul turquesa brillante */
+}
+
+/* Si hay más lenguajes, puedes seguir asignando colores */
+#languageChart .data2 .chart-pie-area {
+    -fx-pie-color: #45B7D1; /* Azul claro */
+}
+
+#languageChart .data3 .chart-pie-area {
+    -fx-pie-color: #96CEB4; /* Verde menta */
+}
+
+.table-view {
+    -fx-background-color: #2c2c3e;
+    -fx-border-color: #3a3a4f;
+    -fx-border-width: 1px;
+    -fx-border-radius: 8px;
+    -fx-table-cell-border-color: transparent;
+    -fx-text-fill: #ABCDED;
+}
+
+.table-view .column-header-background {
+    -fx-background-color: black;
+}
+
+.table-view .column-header,
+.table-view .column-header .label {
+    -fx-font-weight: bold;
+    -fx-text-fill: black;
+}
+
+.table-view .table-row-cell {
+    -fx-border-width: 0;
+    -fx-background-insets: 0;
+}
+
+.table-view .table-row-cell:hover {
+    -fx-background-color: #82877C; 
+}
